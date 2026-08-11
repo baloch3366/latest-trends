@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🛍️ TrendStore — Full-Stack E-commerce Platform
 
 TrendStore is a modern full-stack e-commerce application built with Next.js, TypeScript, MongoDB, and Mongoose.
@@ -144,3 +145,6 @@ Admin authentication and authorization
 👨‍💻 Developer
 
 Built as a full-stack e-commerce project using modern web technologies.
+=======
+# latest-trends
+>>>>>>> d1fa879523c84f96f31a9a53477daa81721292bb
